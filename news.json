@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-09T03:28:25Z",
+  "updated": "2026-12-09T20:16:28Z",
   "items": [
+    {
+      "title": "FDA biosimilar approval opens US market for Northway Biotech",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb004NjlyMERYV3lTRmlsdl95STViUU43aUNFMUdpQTZvc1RaUGlLZWNNUlBkSWJNVFFZdlpvbW5NX3JrbmFBQVhmQTREQ0hZUHRreDVpVXp3QkhLa1RtMG1aUTl2cHlOa0lTdzBhYXhMLWFYaXBUajJyQkd1VHhKWUtzYTZrcnN4TmVDWjZTUnZNUGpaNnY4RXZEUEluRV8zQjUtUGhvR19HQWk2WU5yQm13ejlFT0g4cHZ4b3FhWm5kTHFr?oc=5",
+      "source": "European Pharmaceutical Review",
+      "date": "Dec 7",
+      "timestamp": 1796662594000
+    },
     {
       "title": "FDA rejects Summit\u2019s ivonescimab, derailing US arrival of much-hyped PD-1xVEGF class",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRUFJWnNTQ00yaXJYT21NN1BCMUdpM3BjbjdyUk9WOEFIcGx4U090RlVIbXp6OGVjTkFBREhGUnUtclFRU3d5OS1PVkVNQk9tZGVGSS1wZmNMamlleFBMalZUQzFrNXB5TGN5SzFMd3REcTZCcG5IQXpMMkFYc2lac0VEbnZ4V2NuSTZ4VVJrRnd6TkJfdUtJWmt6VQ?oc=5",
@@ -119,13 +126,6 @@
       "source": "Council on Foreign Relations",
       "date": "Jun 3",
       "timestamp": 1780470000000
-    },
-    {
-      "title": "China\u2019s Rise in Drug Development Looms Over U.S.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3J2dFowWVY5NVM4QXpQVFBiOG9LeFkxZ0oxV291V1B2NXNEMEtIUVM2WWRuYTJzNEJwZHNGaXQySk9iMG0xMDJuM1d0YnV6b2NCUFc1UzlJYVNUV05rRUtMeVFEaHBVY2hSRjYycHpaVUtmU3RhUy1zWUJIY1hUVWs0RQ?oc=5",
-      "source": "The New York Times",
-      "date": "May 31",
-      "timestamp": 1780210800000
     },
     {
       "title": "Alembic Pharma gets FDA tentative nod for breast cancer drug",
@@ -254,13 +254,6 @@
       "timestamp": 1761721200000
     },
     {
-      "title": "Scholar Rock SMA drug rejected due to problems at contract manufacturing site",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFNJcDA0VEtfcmU0SGdMblhCUDNyQzhnWF9HVGtIQzJqdGVSbkJvYVVJeVVYblE4Rjhoc0I3cXdrZkgwU18zQ1VxTk1YS0R3NW5pa0sxSFRYVlVsT2VDR21zSElPRmVscktyWFh3MUhYZjNRNkxDVkE4UzBpUU0wVmF0b3p3QzZRYkR4dGtZZ3VFQUJXVmRuWUJuLXZVX2xZSmlTVUFJR2otQQ?oc=5",
-      "source": "STAT",
-      "date": "Sep 23",
-      "timestamp": 1758610800000
-    },
-    {
       "title": "Upheaval at FDA pushes some biotech firms to move early trials out of US",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSkYzYkhXNjZXWnUtZ3hDcDdYc1B2QUxTNHZzUGtZQlhsSWVyYTFHVDRGU2l4RldlQVVVU01DVFktSFRybXVEczJldU5ZWjN1QnJ5NjM0bXNHZk1UVXZjajVlX19XQzdUM1BILWZpVXozdV96eGdhVktvNTFtaXl6ZWYyU1ZXelAtV3JVeS1jX3F5M291V0x4b2RLazlMU1RJeFplS1RCSC1iTE01SVpad0pNZ1JXYWI1MG5jaVpXNmxEc2JycWt2U0VlTU1neWNiMGxiZzhB?oc=5",
       "source": "Reuters",
@@ -280,6 +273,13 @@
       "source": "Reuters",
       "date": "Jan 2",
       "timestamp": 1704182400000
+    },
+    {
+      "title": "2022 drug approvals: After Aduhelm fiasco, FDA endorsements drop to 37",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEVKc2c4YjF6YnJtXzB0YlBGdUxlV3NUTUQ0MU5rUjVJUXBkeG1ENTJPVmZrU0ZGdDNSVWdodnpvSnV0S0VvYmc0bkhYWGVKU2xjSWV3cXJlQkdaRUlsWVJ2eU5UZG1jQ0lxaVRheUs5UHllc1VtTFFxT2E5T192ZG5uekNOeWY1OFJROTdEWVp5QW96eWgzNjlyWXZJb0hVbzRZenFxVnVVdzBmZ3ZOWk1Jbk94RTV4OGpv?oc=5",
+      "source": "Fierce Pharma",
+      "date": "Jan 3",
+      "timestamp": 1672732800000
     }
   ]
 }
