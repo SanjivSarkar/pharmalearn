@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T09:47:36Z",
+  "updated": "2026-12-16T05:43:33Z",
   "items": [
     {
       "title": "FDA Approves Rare Disease Drugs as Companies Target $1.9 Trillion Market",
@@ -28,6 +28,13 @@
       "source": "RAPS",
       "date": "Nov 10",
       "timestamp": 1794297600000
+    },
+    {
+      "title": "Teva wins FDA approval for monthly schizophrenia injection Weltruza",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWUgybFk4Y1pxNnlkV282M1E0MHJVNGtYLUg0MFB0bm5QcllKNE9uV3VzS0NYOHNhRmVvRGU2bEdCLVotRk9ZME85d2Fkd2FKU1dWZ2wybl9ERUNXbnNlRjlMSzV1ZU9JX2YyX3NlejJxZHk4V2JmU3MzaUh1SXd4VU1Za1htSEtfa3k2TmYxNEtMNnN2eFFSNEt3Yl9hTlp5QkYzT1RYRFRDUHJIbUdIWWQ5M0V3alF2X1F5bXBTMWc1TjI2MTM2NHRYTk1CVmJ1NlVPR0dpanN3dzN3NUEzRFY4eVd5eXVOS1HSAe8BQVVfeXFMUEJ2NDZ2UUFtRC1ON001RWp2SGdYU1RCWk1lVnFIRHVGZXJXOEg1RXNSbW5jSmpUZnVvU3J0a0cxTkVDNXhDLVEyYm5TWFR5Y2ozVmdvWDdyalhaVWZveEd1N2tZOVN2c0s1NUtBdWFsVjE2bXNnb0l0UFhKWFFTN0RTZlVCVkFlZU1FM09GV215dnVWeWxhRVhuZXI4ZW5GQWhxMnVXSmU4S0t3ZkgySmRJV29Td0FmTWtKS2RhbHFGSHR2UVhoU3hENDhiVUpYN1hvdXZHc09lM1NyYlJ5THJWRFBwMHY4SkdQdTc1dEk?oc=5",
+      "source": "ETPharma",
+      "date": "Oct 13",
+      "timestamp": 1791874800000
     },
     {
       "title": "US FDA expands use of Novartis drug for chronic skin condition",
@@ -84,13 +91,6 @@
       "source": "Reuters",
       "date": "Jul 22",
       "timestamp": 1784703600000
-    },
-    {
-      "title": "FDA Faces Staffing Crisis Threatening U.S. Drug Innovation",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxUkotMERtUlBNU3ltOXNxb05LVWhfVzdrS0hWRHdjVDlrZThpampraTI4cUcyREt1ajF3dXlzdGlCUnNKNXdobHpxcGd5cTNWN3ktMGRWSk1iTFFNSTlGM0pNVGVCaDZLd1VVSHk2OXc2aUFreWFKcA?oc=5",
-      "source": "Legis1",
-      "date": "Jul 21",
-      "timestamp": 1784617200000
     },
     {
       "title": "US FDA approves Sanofi's wearable injector form of blood cancer drug",
@@ -172,9 +172,16 @@
     {
       "title": "Hello, Goodbye: Europe loses ground as China becomes powerhouse of innovation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbUREeHJtMVotT0dwaFpPX0ViZk1mamxTWUVYZ2NsWGd3N3Fhb1YzcGx6N1VLZ3FBeV9RTmMtVkxKQTVDZWhBTlpHMm52YnBvempjcmNHWUw4ejhjYmtyY0tXLWR6VXA3dDlFV1hvaXdFQkFnUzYzLTctbXRIUUxoV1YxSy1fLW1oTVE4ZUh1RHR3Sm1I?oc=5",
-      "source": "ING Think",
+      "source": "ing think",
       "date": "Jan 20",
       "timestamp": 1768896000000
+    },
+    {
+      "title": "US FDA delays two drug reviews in new voucher program after safety, efficacy concerns",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS252TFBOTmJWa3NET184czNOZy1RSVktU0RYM1dvUWJuLXpYY3IxM1FIRTU5eHdYQWRUcmd3d1NOWFF5WXVBX19QUmQ0bTB3WHNkVWJ5TnA0dERyZDdCaHg2WVUtTmR2eUpqQ20zSkdFaGdtRjhnVWNZNWQwN09aMURWNGhaX2FNSkktQmVqZ01HTl9DdUpfYVJQaFlpam1MMHJ5YUYtTGtrbG9tRVRvLUx1SnNlOGpXWWY1cFVaQ1phd2VBYzBZV09xYkljQ20ycU5SMTVXTGxqcDlCTXFRX0EwR1RwWUxKcFRqZ1RKZUPSAfQBQVVfeXFMTnZWVG41MFZocUhrV3VlRXZpWmxuWnFNbzF5c0ZPNEc5VXE2bmFFTU1wX2p0WkNmaDFNTmxpOXNzMm1qbXR1NFBlRWJzU0JmN3JnR1o3NEFGV1dDTXo5ZmpIVTdnaHg1ZnFLdE5MaEZtZ25CUXVDa3VHV0x2S0ZBNmoydHE0eVlaS0Z3cDRENEl5Sk5wdzRJc25MckJ5TGpHTjdHbkF1UDEwZkVHTFFWYmdFWDQwbEw1UENGVlp0akFBRk9ZSEhuSHNiUWV5WE12UGM3TTBCbjNBR1V2Q0I2c2M5aGl3NnhndXF5QXlWVENhYThVRA?oc=5",
+      "source": "pharma.economictimes.indiatimes.com",
+      "date": "Jan 16",
+      "timestamp": 1768550400000
     },
     {
       "title": "US FDA approves Fortress Bio and Zydus' treatment for a rare pediatric disease",
@@ -231,13 +238,6 @@
       "source": "Reuters",
       "date": "Oct 29",
       "timestamp": 1761721200000
-    },
-    {
-      "title": "Crinetics wins FDA approval for acromegaly drug, faces competition with Novartis and Ipsen",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlZPaTVLYmx4LTBGUDhVbm80RTVqMS05Q3RQTXhxckhuWEEyNDluZzRUaHpiR0gyWUUwTTFMbXpJWEtvN2hjcV9hSkpFY3EtOVc2R0V0aGhQVGpMU1VkZWF3TVJpd05hWjdablVnaXMzb0o5bXZKdGRDQmFDbUFsZVJLbjhkVGVldmI4Vm5WcDhreENtNzBPUmJYLWk2RDJPMHFGR3YtQmo?oc=5",
-      "source": "STAT",
-      "date": "Sep 25",
-      "timestamp": 1758783600000
     },
     {
       "title": "\u2018Weak\u2019 evidence and an \u2018unpleasant\u2019 odor: FDA sheds light on drug refusal process",
