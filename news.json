@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:43:33Z",
+  "updated": "2026-12-16T16:53:06Z",
   "items": [
     {
       "title": "FDA Approves Rare Disease Drugs as Companies Target $1.9 Trillion Market",
@@ -14,6 +14,13 @@
       "source": "Manufacturing Chemist",
       "date": "Dec 11",
       "timestamp": 1796988395000
+    },
+    {
+      "title": "FDA rejects cancer drug invented in China in blow to Beijing\u2019s biotech sector",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSF81czliZUJkMnRRbzNpUENZS2NDTm5QNzd5UkI3Qk10R1hmcnIyNnJfQVY1SkJlZkJnc2RMUzhobDh5VTI4cUs2NjIwN3FPdVhHSV9taHRhaDBJWjlNZUFHLThTd01vZGZzVklhLVV4NlFOTlZZWjEzN2s4RW1peDF5N0w?oc=5",
+      "source": "Financial Times",
+      "date": "Nov 16",
+      "timestamp": 1794816000000
     },
     {
       "title": "FDA rejects Summit\u2019s ivonescimab, derailing US arrival of much-hyped PD-1xVEGF class",
@@ -175,13 +182,6 @@
       "source": "ing think",
       "date": "Jan 20",
       "timestamp": 1768896000000
-    },
-    {
-      "title": "US FDA delays two drug reviews in new voucher program after safety, efficacy concerns",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS252TFBOTmJWa3NET184czNOZy1RSVktU0RYM1dvUWJuLXpYY3IxM1FIRTU5eHdYQWRUcmd3d1NOWFF5WXVBX19QUmQ0bTB3WHNkVWJ5TnA0dERyZDdCaHg2WVUtTmR2eUpqQ20zSkdFaGdtRjhnVWNZNWQwN09aMURWNGhaX2FNSkktQmVqZ01HTl9DdUpfYVJQaFlpam1MMHJ5YUYtTGtrbG9tRVRvLUx1SnNlOGpXWWY1cFVaQ1phd2VBYzBZV09xYkljQ20ycU5SMTVXTGxqcDlCTXFRX0EwR1RwWUxKcFRqZ1RKZUPSAfQBQVVfeXFMTnZWVG41MFZocUhrV3VlRXZpWmxuWnFNbzF5c0ZPNEc5VXE2bmFFTU1wX2p0WkNmaDFNTmxpOXNzMm1qbXR1NFBlRWJzU0JmN3JnR1o3NEFGV1dDTXo5ZmpIVTdnaHg1ZnFLdE5MaEZtZ25CUXVDa3VHV0x2S0ZBNmoydHE0eVlaS0Z3cDRENEl5Sk5wdzRJc25MckJ5TGpHTjdHbkF1UDEwZkVHTFFWYmdFWDQwbEw1UENGVlp0akFBRk9ZSEhuSHNiUWV5WE12UGM3TTBCbjNBR1V2Q0I2c2M5aGl3NnhndXF5QXlWVENhYThVRA?oc=5",
-      "source": "pharma.economictimes.indiatimes.com",
-      "date": "Jan 16",
-      "timestamp": 1768550400000
     },
     {
       "title": "US FDA approves Fortress Bio and Zydus' treatment for a rare pediatric disease",
