@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:39:42Z",
+  "updated": "2026-12-17T21:53:49Z",
   "items": [
     {
       "title": "FDA Approves Rare Disease Drugs as Companies Target $1.9 Trillion Market",
@@ -16,6 +16,13 @@
       "timestamp": 1796988395000
     },
     {
+      "title": "How Biotech Upstart Beren Turned a Pharma Failure Into a First-in-Class FDA Approval",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGliZ3U5b1Zic1MxN0N1b2NtX2ljZ0tmTm9NZEpxYV9JdkE1T1R6bEpMWW4wbk5sVW5NTFlTY2NXckNRRTllZXc0VE4tcHJ4Yy1PcHI0UVlLRGFINWZsSHpYMEFVSkpUeUd3cG1zalRtdENSYnJUczl5ajJZdEQ1X1J5Um9NRXVnUnhSdUpmOS1oNzdDZ0VTQm9mVmstRm1GVV9iSDVSelNKTmZrOEZ1c2p2Q00yT3ZZeXY2Q0Jxb1Zsdw?oc=5",
+      "source": "MedCity News",
+      "date": "Nov 22",
+      "timestamp": 1795334400000
+    },
+    {
       "title": "FDA rejects Summit\u2019s ivonescimab, derailing US arrival of much-hyped PD-1xVEGF class",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRUFJWnNTQ00yaXJYT21NN1BCMUdpM3BjbjdyUk9WOEFIcGx4U090RlVIbXp6OGVjTkFBREhGUnUtclFRU3d5OS1PVkVNQk9tZGVGSS1wZmNMamlleFBMalZUQzFrNXB5TGN5SzFMd3REcTZCcG5IQXpMMkFYc2lac0VEbnZ4V2NuSTZ4VVJrRnd6TkJfdUtJWmt6VQ?oc=5",
       "source": "Fierce Pharma",
@@ -28,6 +35,13 @@
       "source": "RAPS",
       "date": "Nov 10",
       "timestamp": 1794297600000
+    },
+    {
+      "title": "As Politicians Argue About China, US Patients Find Cutting-Edge Treatment There",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWxxQVVxN3R0RjlRTXEzemRWOTktYmQ1Rm13X05WVzk2a2FCSzgxTEFTLTN4VjZIX201b19LYnhtQ0RpX04yVC03dEx5V0VyNnJiT0RYRGJsSzFyN2Y4UElwU3J1Q29hRVpZdTF6bjdRd3BpcGNJekdBSmZuS3hLekwyTVVrYTZDcFc5Q2toaWxsek11VFdLT0twbFdHTTRCYTh3M3doNmdBa2JvS1drSjVMYW9wTWJ3QVZWZG4zNA?oc=5",
+      "source": "KFF Health News",
+      "date": "Oct 20",
+      "timestamp": 1792479600000
     },
     {
       "title": "Roche sets sights on FDA approval decision of July 2027 with updated eye drug data",
@@ -72,11 +86,11 @@
       "timestamp": 1789023600000
     },
     {
-      "title": "Roche nabs expanded FDA approval for diagnostic tied to Jazz\u2019s cancer drug",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM3pCV3htUk9FeUROWDBFMnRiN1M3M2lieHRrTEZ4akUzaVRvamRWRGhIWFk1REc2WFBwbTI5QnViQS1ETFF5RWdnbGxwSjhDWnRxYnRRTExVNGRia19hZmZra0VzeDk1THpJaHJ1b0c1eTJDaGFCSl9NMHJqeWcteGRvUlRENUxJbFZFNjFTa3hJalR2Q0JrN0Q5MkVzUW1OZzBFbTZNdU9TZw?oc=5",
-      "source": "Fierce Biotech",
-      "date": "Aug 27",
-      "timestamp": 1787814000000
+      "title": "Regeneron wins FDA approval to challenge Ipsen for rare bone disease market",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmdFbkZQRkZaOTRudE9SZ1JDR2J2TUpQQWxNYy1BYm5CaE5WVVRGdzlqWFczTS1fQmExeC0xV2pzSXFLY3I4b2Y2T0p0ZDBiWmV1WGg2LXRGWGdXZ2xPV3VFenVURkx4eE9MVG1CQ2hRZHprb3VEbHYtY3ZLLWpLR2RzRi1NQi1iN1g1SjdROXg5V3p5eDVZbjFRUVRyc1AzcW5YMUNNUQ?oc=5",
+      "source": "BioSpace",
+      "date": "Aug 20",
+      "timestamp": 1787209200000
     },
     {
       "title": "Biotech experts want FDA drug reviews based on science, not politics",
@@ -98,13 +112,6 @@
       "source": "Fierce Pharma",
       "date": "Jul 7",
       "timestamp": 1783407600000
-    },
-    {
-      "title": "Opinion: The FDA must put biotech at its center or continue to cede early research to China",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3dHUDJiSjNQMDJmanI3dzFZV3lJUDd5emNYTy1vTGh1SDVkQlpDekJSanZlS0ZkTHUzSUdObUYwdGk1dzZucFdWNGVkeGVDZmxYNVV2azBfNFFmQ2xFMG5TdlU3VDdhN1B1ZWZuNnpCNEZOem9FVWFmTzBheG5pRGdnWW0tZXkzUmt2cEpHbzE4M0VqVzVjNmkzU19pOW1CRXBKWnQwbzNJMGFhWk5DUUJBZUpLbUpyeWRB?oc=5",
-      "source": "BioSpace",
-      "date": "Jul 6",
-      "timestamp": 1783321200000
     },
     {
       "title": "Seven Companies Selected for FDA Pilot to Strengthen US Drug Supply Chain",
@@ -198,25 +205,11 @@
       "timestamp": 1768204800000
     },
     {
-      "title": "The emerging epicenter: Asia\u2019s role in biopharma\u2019s future",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUt6TjhqalJoV0RyTGFjdVoyaUdFQ3VFbHlVNXBpQ2lPMXdmU2pXbGxSTWtmY0otM0dTZktkS3pXVXk2Y2RYTnAtOUJJTDlzRkFwOXlkaDNMTS1lYm4wMXNZbGpuYWhTUFZHUlF2clJHU2tLaVQ3WXFDQ1E5WFJBR2hiY3dPNUFQbURaZjNJOGlUU3lSTGZHUkxJOGtBaUJnTW9SZ3JtMXN2bUdMY3psLU15dzBMX2ZR?oc=5",
-      "source": "McKinsey & Company",
-      "date": "Jan 7",
-      "timestamp": 1767772800000
-    },
-    {
       "title": "2025 drug approvals: Despite FDA tumult and macro uncertainty, biopharma scored with 55 new products",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQjVRa3Fjay05WEdjelFUYkNVdVQ5VFFPYk42eGRvLXpTOVJYdHJaTjY4RjE3VHlmOWM0SDV1QmZKNEJXTmg0YVd2eEptbllhaklWQy1vRWdwNC1aUmptb1BfdGZLUQ?oc=5",
       "source": "Fierce Pharma",
       "date": "Jan 5",
       "timestamp": 1767600000000
-    },
-    {
-      "title": "Cytokinetics heart drug wins FDA approval, the biotech\u2019s first",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3JCYk1PcUE4QnFWS0JmdW9id3V0dW9BVk5YWW8wYmtxU1RtN0ZUOEozX05jclR6VFdSSWhaOExMLVhmSktrZ2hBOGxva3NJbWtJeEotcXluVnAtbnE3cFJGVWpkOElUUldGbDBEeDExRDhGazhZMXU5a2UtSnpiZUJNbkhCOW53?oc=5",
-      "source": "STAT",
-      "date": "Dec 19",
-      "timestamp": 1766131200000
     },
     {
       "title": "GSK rounds out year of approvals with FDA asthma nod for long-acting biologic Exdensur",
@@ -259,6 +252,13 @@
       "source": "Reuters",
       "date": "May 14",
       "timestamp": 1747206000000
+    },
+    {
+      "title": "How to stop the shift of drug discovery from the U.S. to China",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLW4wcjk0X2EyMGZSZ2NzcmoyamxHVGhQS0VCeGVDMmVQTlhrRllsajRrSTV3ek1hczluTnk5Vmk0OVBaZzlVM3pDdi1WM2RsdTc2alo2NG1yeEFtaWNMbEVYZXFya05VakRSc1BEWlYwUFk5a0otMlZCcWNLd05BbHRqdWlJYzRsenlFajdLQ1hUWkZNRXZNUl9VUHNWNUk?oc=5",
+      "source": "STAT",
+      "date": "May 6",
+      "timestamp": 1746514800000
     },
     {
       "title": "2024 drug approvals: Small companies loom large with several key FDA nods",
