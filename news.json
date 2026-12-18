@@ -1,16 +1,9 @@
 {
-  "updated": "2026-12-18T12:15:30Z",
+  "updated": "2026-12-18T21:43:12Z",
   "items": [
     {
       "title": "U.S. lawmakers introduce bipartisan ban on bets tied to clinical trials and FDA",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnpZNWdtNERhWUhJdFJHZ3NwaGRhcXp4RUQxdjdNM0V1M2lmeE45YkM2cGh1Rm5Ga0Qxa0ZNSmVYYmtyYk1HM1lRUTZNWmZ0aHFFTkJ0bldiYnZRbk5XY0FwTUFTUnhMaURjZWhjVWNIQUFPT1hhbWNtWjJvdDBlV3VxVUZoRWNw?oc=5",
-      "source": "\ub354\ud30c\ub9c8\ub274\uc2a4",
-      "date": "Dec 18",
-      "timestamp": 1797567733000
-    },
-    {
-      "title": "Novo Nordisk wins FDA approval for first GLP-1-amylin obesity drug",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkQzJqMUM2M2ptSi1zRmNaWHFnUlNLYTAwT3RuMm1QSmFLRlI5ODF6UzRXSS05YW5KUC1FbUtXMS1wMjdmazAyUEpTZFRPajJnUm9nUGtOR05QNTR3d3J0U1FGWmljbUNDLVZHVTlCSnByV0VHNWR5QS1KSDhPdw?oc=5",
       "source": "\ub354\ud30c\ub9c8\ub274\uc2a4",
       "date": "Dec 18",
       "timestamp": 1797567733000
@@ -28,6 +21,13 @@
       "source": "Manufacturing Chemist",
       "date": "Dec 11",
       "timestamp": 1796988395000
+    },
+    {
+      "title": "FDA biosimilar approval opens US market for Northway Biotech",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb004NjlyMERYV3lTRmlsdl95STViUU43aUNFMUdpQTZvc1RaUGlLZWNNUlBkSWJNVFFZdlpvbW5NX3JrbmFBQVhmQTREQ0hZUHRreDVpVXp3QkhLa1RtMG1aUTl2cHlOa0lTdzBhYXhMLWFYaXBUajJyQkd1VHhKWUtzYTZrcnN4TmVDWjZTUnZNUGpaNnY4RXZEUEluRV8zQjUtUGhvR19HQWk2WU5yQm13ejlFT0g4cHZ4b3FhWm5kTHFr?oc=5",
+      "source": "European Pharmaceutical Review",
+      "date": "Dec 7",
+      "timestamp": 1796630400000
     },
     {
       "title": "How Biotech Upstart Beren Turned a Pharma Failure Into a First-in-Class FDA Approval",
@@ -100,13 +100,6 @@
       "timestamp": 1789023600000
     },
     {
-      "title": "US FDA approves Replimune's skin cancer drug after prior rejections",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzRDTVZPLXhNYTNDWDYyVXZTemQwOXJNQVlVblBvZHVpbUxPX0dQQzVRVTJIT2h5ZmFjVGlOZjNScjRPT1FveDliRmtNdEh5WEtNWUF4Sk5xVi1qdV9aQ3A3eEZvWHNGUDFCWGNhT0ZEb2gwdWw1amRPWkJ2d1M4em1VVVZCdUM3YW9JLXhMamVWOUFseVZnNTd3OWFwaFdWdy1VNVlITVVqUWR6dFYzZ0xFRzlGZw?oc=5",
-      "source": "Reuters",
-      "date": "Aug 6",
-      "timestamp": 1785999600000
-    },
-    {
       "title": "Biotech experts want FDA drug reviews based on science, not politics",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDNBOVdaVWpfaEg5eml6RUhCZW42WE1DTGlKbHEtdTBSUkJ4MlJjLUQ5WDdyY3lVcUJXNmU0Wmlyb29DdVdWZXQ3UV9KMTEyX3JYUlJlRFBGcUxfeFN4RUF5ZWliV3ItQUp3QnBvYk9UVkxuRDdyMXBEWm1wWWhxUUwtejVETVZWcERCMF9SX3NEbzhJclhSNEcxOGRjbmVmQ0tWRWZMT2VMSGtZTzNHQ2pubC1DQW5V?oc=5",
       "source": "Reuters",
@@ -140,6 +133,13 @@
       "source": "Council on Foreign Relations",
       "date": "Jun 3",
       "timestamp": 1780470000000
+    },
+    {
+      "title": "China\u2019s Rise in Drug Development Looms Over U.S.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3J2dFowWVY5NVM4QXpQVFBiOG9LeFkxZ0oxV291V1B2NXNEMEtIUVM2WWRuYTJzNEJwZHNGaXQySk9iMG0xMDJuM1d0YnV6b2NCUFc1UzlJYVNUV05rRUtMeVFEaHBVY2hSRjYycHpaVUtmU3RhUy1zWUJIY1hUVWs0RQ?oc=5",
+      "source": "The New York Times",
+      "date": "May 31",
+      "timestamp": 1780210800000
     },
     {
       "title": "AstraZeneca's blood pressure drug wins US approval",
