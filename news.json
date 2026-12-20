@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:00:06Z",
+  "updated": "2026-12-20T04:18:49Z",
   "items": [
     {
       "title": "Novo Nordisk wins FDA approval for first GLP-1-amylin obesity drug",
@@ -142,13 +142,6 @@
       "timestamp": 1782802800000
     },
     {
-      "title": "The Pharma Choke Point",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURUNMRkhJUERtaDV2MzBBWnJsUUNPVFpsZ0VPZnVwemdKNXBmdnQtWmhmUXZ6aUw2aGc0bkdhMzQ4TVNvWmlwdEFKaXJZdEF6am95MS1LdkpjMWMyWFdV?oc=5",
-      "source": "Council on Foreign Relations",
-      "date": "Jun 3",
-      "timestamp": 1780470000000
-    },
-    {
       "title": "AstraZeneca's blood pressure drug wins US approval",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNENCNjcxNGozLUFORkZKM0NRMUpvOE5sVk5wMDJUR2dQZDJQZm95YVRIeENYeHNkOGZ1Tjl5NVR4OXh5V3ZwRmdQTHhoSEdPbmo3SklRcm1icUpxVUx0Y04yeHZRTkI4aEZ1QWcxNmUzS2pHM3pnQ3lmb3RvVWp4TzZhTUJOTlNWdUpBSlM2cVljSkhBOF92UGJwanNmZ0o2NS1rLWV4UzlJMWswd1FrTVVWZFpqMXBZYzVDQ0xGWVFiM3NRVlF1V1Q4V3VOd1lvM3fSAdcBQVVfeXFMTkQ2MWVwLUpqQXZpcGZZS3E1QTRua0Q1THc4RFhvM1lSMzhuRlplbEVYUEhPY29YeU1VdnByOWFQYVZIMk0zRllsTjBpaUlFTnE0RWc4NHVNeXJ4SUNTemFTNVpKZHNHV2szZHJkbUVJdVJFTUlBSjN6b2N5d0hkU2k0ODhFSE1kaTBWMlc0c2QtcmwtMHp4ZFNTbU5ST0M1dG1TNjlJR0l4dWExLVEwX0N1dExGbUczWFJrcUFpQVIzSXQxWVdWZXBxZmc0ODVBcG1KclhzdGc?oc=5",
       "source": "ETPharma",
@@ -280,6 +273,13 @@
       "source": "Reuters",
       "date": "Jan 2",
       "timestamp": 1704182400000
+    },
+    {
+      "title": "2022 drug approvals: After Aduhelm fiasco, FDA endorsements drop to 37",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEVKc2c4YjF6YnJtXzB0YlBGdUxlV3NUTUQ0MU5rUjVJUXBkeG1ENTJPVmZrU0ZGdDNSVWdodnpvSnV0S0VvYmc0bkhYWGVKU2xjSWV3cXJlQkdaRUlsWVJ2eU5UZG1jQ0lxaVRheUs5UHllc1VtTFFxT2E5T192ZG5uekNOeWY1OFJROTdEWVp5QW96eWgzNjlyWXZJb0hVbzRZenFxVnVVdzBmZ3ZOWk1Jbk94RTV4OGpv?oc=5",
+      "source": "Fierce Pharma",
+      "date": "Jan 3",
+      "timestamp": 1672732800000
     }
   ]
 }
