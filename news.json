@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T04:47:12Z",
+  "updated": "2026-12-21T14:39:08Z",
   "items": [
     {
       "title": "Novo Nordisk wins FDA approval for first GLP-1-amylin obesity drug",
@@ -21,13 +21,6 @@
       "source": "Manufacturing Chemist",
       "date": "Dec 11",
       "timestamp": 1796988395000
-    },
-    {
-      "title": "FDA biosimilar approval opens US market for Northway Biotech",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb004NjlyMERYV3lTRmlsdl95STViUU43aUNFMUdpQTZvc1RaUGlLZWNNUlBkSWJNVFFZdlpvbW5NX3JrbmFBQVhmQTREQ0hZUHRreDVpVXp3QkhLa1RtMG1aUTl2cHlOa0lTdzBhYXhMLWFYaXBUajJyQkd1VHhKWUtzYTZrcnN4TmVDWjZTUnZNUGpaNnY4RXZEUEluRV8zQjUtUGhvR19HQWk2WU5yQm13ejlFT0g4cHZ4b3FhWm5kTHFr?oc=5",
-      "source": "European Pharmaceutical Review",
-      "date": "Dec 7",
-      "timestamp": 1796630400000
     },
     {
       "title": "How Biotech Upstart Beren Turned a Pharma Failure Into a First-in-Class FDA Approval",
@@ -100,13 +93,6 @@
       "timestamp": 1789023600000
     },
     {
-      "title": "Regeneron wins FDA approval to challenge Ipsen for rare bone disease market",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmdFbkZQRkZaOTRudE9SZ1JDR2J2TUpQQWxNYy1BYm5CaE5WVVRGdzlqWFczTS1fQmExeC0xV2pzSXFLY3I4b2Y2T0p0ZDBiWmV1WGg2LXRGWGdXZ2xPV3VFenVURkx4eE9MVG1CQ2hRZHprb3VEbHYtY3ZLLWpLR2RzRi1NQi1iN1g1SjdROXg5V3p5eDVZbjFRUVRyc1AzcW5YMUNNUQ?oc=5",
-      "source": "BioSpace",
-      "date": "Aug 20",
-      "timestamp": 1787209200000
-    },
-    {
       "title": "US FDA approves Replimune's skin cancer drug after prior rejections",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzRDTVZPLXhNYTNDWDYyVXZTemQwOXJNQVlVblBvZHVpbUxPX0dQQzVRVTJIT2h5ZmFjVGlOZjNScjRPT1FveDliRmtNdEh5WEtNWUF4Sk5xVi1qdV9aQ3A3eEZvWHNGUDFCWGNhT0ZEb2gwdWw1amRPWkJ2d1M4em1VVVZCdUM3YW9JLXhMamVWOUFseVZnNTd3OWFwaFdWdy1VNVlITVVqUWR6dFYzZ0xFRzlGZw?oc=5",
       "source": "Reuters",
@@ -119,13 +105,6 @@
       "source": "Reuters",
       "date": "Jul 22",
       "timestamp": 1784703600000
-    },
-    {
-      "title": "FDA Faces Staffing Crisis Threatening U.S. Drug Innovation",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxUkotMERtUlBNU3ltOXNxb05LVWhfVzdrS0hWRHdjVDlrZThpampraTI4cUcyREt1ajF3dXlzdGlCUnNKNXdobHpxcGd5cTNWN3ktMGRWSk1iTFFNSTlGM0pNVGVCaDZLd1VVSHk2OXc2aUFreWFKcA?oc=5",
-      "source": "Legis1",
-      "date": "Jul 21",
-      "timestamp": 1784617200000
     },
     {
       "title": "US FDA approves Sanofi's wearable injector form of blood cancer drug",
@@ -147,6 +126,13 @@
       "source": "Pharmaceutical Commerce",
       "date": "Jun 30",
       "timestamp": 1782802800000
+    },
+    {
+      "title": "Mid-sized European drugmakers are snapping up US biotechs. Will the surge continue?",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdXFILUtYcG9FNE9HWDdiUUZjSDRoZXVIRDcyN0hobmllX0trOVc0eVFxdjZ5YzF2WWpLT3cxenVRVlhhMFpoSzNLUzhZaHdIXzhYOGM3QU9zejBjc3F0VmVISk9ndzkydUxCREFnbjU4VjBEbEtxZU5aUUh3LUh0TUZWUml5YnBHM3BWZ2V5Y2E3OEtPZ2FZSFFudE9id0xEeU9MV3MzeFlYVnU0LTJtWnp6eUhWZw?oc=5",
+      "source": "BioSpace",
+      "date": "May 13",
+      "timestamp": 1778655600000
     },
     {
       "title": "FDA to reconsider treatment for rare cancer after its surprise rejection",
@@ -191,13 +177,6 @@
       "timestamp": 1770019200000
     },
     {
-      "title": "China threatens U.S.' drug-making crown amid Trump admin's research overhaul",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TNEdRRnJOeXNNd1dVZVBNa0NuQWxocTlLb2FFT1FVWHpnakYzWDdtOUZzeDU4RTNMRlZ3RWhtZzJEM0t3UXN6MnhvWTBqVGIwZHJhdk9wR0pZVTY2S2hRQ1NWQUtYMU1NaXc?oc=5",
-      "source": "Axios",
-      "date": "Jan 30",
-      "timestamp": 1769760000000
-    },
-    {
       "title": "Hello, Goodbye: Europe loses ground as China becomes powerhouse of innovation",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbUREeHJtMVotT0dwaFpPX0ViZk1mamxTWUVYZ2NsWGd3N3Fhb1YzcGx6N1VLZ3FBeV9RTmMtVkxKQTVDZWhBTlpHMm52YnBvempjcmNHWUw4ejhjYmtyY0tXLWR6VXA3dDlFV1hvaXdFQkFnUzYzLTctbXRIUUxoV1YxSy1fLW1oTVE4ZUh1RHR3Sm1I?oc=5",
       "source": "ING Think",
@@ -212,11 +191,25 @@
       "timestamp": 1768291200000
     },
     {
+      "title": "The top 10 biopharma M&A deals of 2025",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrbFY5MjJEV015dFlNOUhfUlVocG9WVmdZOThJTE5oLU0wX3lFUjdhckFMelItb05jV3JGeTBhUmlsYWE2LWZCWk5kbmF0T29BemEwZ3M3UjRxU0NWVmRsaDdvWnFOeWtKMHhoUTRWbWw1NnpT?oc=5",
+      "source": "Fierce Pharma",
+      "date": "Jan 12",
+      "timestamp": 1768204800000
+    },
+    {
       "title": "2025 drug approvals: Despite FDA tumult and macro uncertainty, biopharma scored with 55 new products",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQjVRa3Fjay05WEdjelFUYkNVdVQ5VFFPYk42eGRvLXpTOVJYdHJaTjY4RjE3VHlmOWM0SDV1QmZKNEJXTmg0YVd2eEptbllhaklWQy1vRWdwNC1aUmptb1BfdGZLUQ?oc=5",
       "source": "Fierce Pharma",
       "date": "Jan 5",
       "timestamp": 1767600000000
+    },
+    {
+      "title": "US FDA approves Vanda Pharmaceuticals' motion sickness drug",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNWxoYTdxME1xRzN1OGp6aGhyeUVNaHZ0YXUyNVpoY2psUTFJU3RSd2hld3JPcExHT0lXSXNrb0IxWGU5STNMODdBaHd3NUFoaG1VdUhFdTJicDZHc2FkUEpuN0oyM1Q4eWR6c3ZYcDV2Z1hGZl92YlJHejhUU0hBd19vM28wZ1M4U21pUF9PWExwTlhMZlYtakhxUHdIcGMyUkdBRGlsWG1kSlMtZWVEcE5KamRzTHVBd3FPRWtmNlBNMkxncE1YZVlaSW5tdG9GMWZzcXYtc05lVTFudEHSAeMBQVVfeXFMTUhYYl9fMjBhZDRINjUxNndFNno0RU8ycnVsVmV1Ri03SWo5a1dBTm5UR3Z3Y092Q24zb3UwSVd5d1kwcHl0ODc3VndFMmhqRmlYa1VqSWthT3hZbEZjS1VkUXdpUEZHbnRycVhSZzRLWkJsR2p0cGVaZW1yRG0tekQyY3ZzMU1MSWtkTUtVRkF5Q0ltdGhLVGpnc3NFMzFsclltaTdlNUhsZTB2NTYyamlDck1DUjhfUEJmR08tNktWbHB2MVp3bzEzMWtFd01PRFJlT3ZDLVlnODJDeEl1X0RtcGs?oc=5",
+      "source": "ETPharma",
+      "date": "Jan 3",
+      "timestamp": 1767427200000
     },
     {
       "title": "Cytokinetics heart drug wins FDA approval, the biotech\u2019s first",
@@ -245,6 +238,13 @@
       "source": "Reuters",
       "date": "Oct 29",
       "timestamp": 1761721200000
+    },
+    {
+      "title": "\u2018Weak\u2019 evidence and an \u2018unpleasant\u2019 odor: FDA sheds light on drug refusal process",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2VnQ2dpOVVYRjBlMnFvNG9HcTdPOHFfTUhYSV8tOVZ4LVpMUjRydUJYcS1obFdiS01ob2dac1F6akEyUFBEakZ6emc5U2RBQ05KQ1Bxd1Z0Y2UwYnpHV2YyQk5WMzZPRklHb2hrdHBCblNqRVZ4MENLYjhlMFRaLXFqbGF1VDFnc1FFUU9TYU52S2tUbzExaEtKcm5rRWVjcjRYYUxjUnBlSVk?oc=5",
+      "source": "Fierce Pharma",
+      "date": "Jul 11",
+      "timestamp": 1752217200000
     },
     {
       "title": "Upheaval at FDA pushes some biotech firms to move early trials out of US",
