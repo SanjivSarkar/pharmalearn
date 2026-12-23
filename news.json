@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:50:48Z",
+  "updated": "2026-12-23T05:25:47Z",
   "items": [
     {
       "title": "FDA Approves Rare Disease Drugs as Companies Target $1.9 Trillion Market",
@@ -128,13 +128,6 @@
       "timestamp": 1782802800000
     },
     {
-      "title": "The Pharma Choke Point",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURUNMRkhJUERtaDV2MzBBWnJsUUNPVFpsZ0VPZnVwemdKNXBmdnQtWmhmUXZ6aUw2aGc0bkdhMzQ4TVNvWmlwdEFKaXJZdEF6am95MS1LdkpjMWMyWFdV?oc=5",
-      "source": "Council on Foreign Relations",
-      "date": "Jun 3",
-      "timestamp": 1780470000000
-    },
-    {
       "title": "FDA to reconsider treatment for rare cancer after its surprise rejection",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOek1rM1FHU3hZUkZmOG9BWjJVT3VNWWhBUWcwcWR6d1BTYmxqWUVyeG1WTmNyeGlQZnJyVm5RX3JxaFhlZ3FSZnBWRjFRM0NqLURGN1RlV2hPcGRSeG03TVNLc1Myc1Jmc3hnMmw5NHJYWVlpM05HdUo0N0duZmprejZRTQ?oc=5",
       "source": "STAT",
@@ -154,6 +147,13 @@
       "source": "Fierce Pharma",
       "date": "Apr 7",
       "timestamp": 1775545200000
+    },
+    {
+      "title": "What 3 recent FDA rejections reveal about shifts inside the agency",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXF1d3RidzFSRGFkRDA3UDRYbXdLVlpycWIxQkpobGhCaDFoVWlzMjMyeGpmeFNpVllnd25lVW1laDNkeUEzYzdmM2xqVTJMYzZsSmVOZ0hnalNlUmxtNGdIVjZ4Y2Qya3A1M3hhandjMHlobzBRTUhLekwteFJlRHhvZTRQRnhzWFN2eVZB?oc=5",
+      "source": "Pharma Voice",
+      "date": "Mar 4",
+      "timestamp": 1772611200000
     },
     {
       "title": "A rare disease drug was approvable, then it wasn\u2019t. Inside a surprise rejection by the FDA",
@@ -198,13 +198,6 @@
       "timestamp": 1768204800000
     },
     {
-      "title": "The emerging epicenter: Asia\u2019s role in biopharma\u2019s future",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUt6TjhqalJoV0RyTGFjdVoyaUdFQ3VFbHlVNXBpQ2lPMXdmU2pXbGxSTWtmY0otM0dTZktkS3pXVXk2Y2RYTnAtOUJJTDlzRkFwOXlkaDNMTS1lYm4wMXNZbGpuYWhTUFZHUlF2clJHU2tLaVQ3WXFDQ1E5WFJBR2hiY3dPNUFQbURaZjNJOGlUU3lSTGZHUkxJOGtBaUJnTW9SZ3JtMXN2bUdMY3psLU15dzBMX2ZR?oc=5",
-      "source": "McKinsey & Company",
-      "date": "Jan 7",
-      "timestamp": 1767772800000
-    },
-    {
       "title": "2025 drug approvals: Despite FDA tumult and macro uncertainty, biopharma scored with 55 new products",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQjVRa3Fjay05WEdjelFUYkNVdVQ5VFFPYk42eGRvLXpTOVJYdHJaTjY4RjE3VHlmOWM0SDV1QmZKNEJXTmg0YVd2eEptbllhaklWQy1vRWdwNC1aUmptb1BfdGZLUQ?oc=5",
       "source": "Fierce Pharma",
@@ -212,11 +205,11 @@
       "timestamp": 1767600000000
     },
     {
-      "title": "FDA comes bearing gifts early for Cytokinetics and blockbuster-to-be Myqorzo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWE9fM3BoZmdsbDRTSzBTZFB4RXFmTzRHSUY5R0JoaW5GMmtHd3FJTXRaLWNVMTlFdXRQTDJLcG4zbF9EWUNNdmp0dnNVTk1BR2Z5OWhNNVlkeUNFN09ROUVoclZpc2NxTDdtQXltMEthZEFrQkZvS1Bsanl6MjM5SUJ1M1BhZFMtWGlvSDdNZHFuSG5mV1prakdiVXJYV3Rya2dNNVJYcnUwcnZW?oc=5",
-      "source": "Fierce Pharma",
-      "date": "Dec 22",
-      "timestamp": 1766390400000
+      "title": "US FDA approves Vanda Pharmaceuticals' motion sickness drug",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNWxoYTdxME1xRzN1OGp6aGhyeUVNaHZ0YXUyNVpoY2psUTFJU3RSd2hld3JPcExHT0lXSXNrb0IxWGU5STNMODdBaHd3NUFoaG1VdUhFdTJicDZHc2FkUEpuN0oyM1Q4eWR6c3ZYcDV2Z1hGZl92YlJHejhUU0hBd19vM28wZ1M4U21pUF9PWExwTlhMZlYtakhxUHdIcGMyUkdBRGlsWG1kSlMtZWVEcE5KamRzTHVBd3FPRWtmNlBNMkxncE1YZVlaSW5tdG9GMWZzcXYtc05lVTFudEHSAeMBQVVfeXFMTUhYYl9fMjBhZDRINjUxNndFNno0RU8ycnVsVmV1Ri03SWo5a1dBTm5UR3Z3Y092Q24zb3UwSVd5d1kwcHl0ODc3VndFMmhqRmlYa1VqSWthT3hZbEZjS1VkUXdpUEZHbnRycVhSZzRLWkJsR2p0cGVaZW1yRG0tekQyY3ZzMU1MSWtkTUtVRkF5Q0ltdGhLVGpnc3NFMzFsclltaTdlNUhsZTB2NTYyamlDck1DUjhfUEJmR08tNktWbHB2MVp3bzEzMWtFd01PRFJlT3ZDLVlnODJDeEl1X0RtcGs?oc=5",
+      "source": "ETPharma",
+      "date": "Jan 3",
+      "timestamp": 1767427200000
     },
     {
       "title": "Cytokinetics heart drug wins FDA approval, the biotech\u2019s first",
@@ -240,18 +233,18 @@
       "timestamp": 1763452800000
     },
     {
-      "title": "Arrowhead strikes true with 1st FDA approval, but Ionis competition looms",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05UdnRDMU9hQVBDdWhWSUJRcDVEMmtjdU5YS1hKRGNhM3h6WlhlaU1qaGFYWUtnMkV3cTlpSmk4MloyU2I1WlV3a3dCUWxBcEpaWk1rdXhXZ3pSN3lrZy0wV2pUOEwtM0NSdXM2MTVkMG1nM29nVXo5a1NwdktQREtaQ0N5SW5JODhiX2VjYmg1QURSWmhYQlpxNnBTc1lwWGg2RXZJRVlQcFJYczM2cDhhMEZZNTlheWF5V1hB?oc=5",
-      "source": "Fierce Pharma",
-      "date": "Nov 18",
-      "timestamp": 1763452800000
-    },
-    {
       "title": "US FDA proposes moves to speed availability of some cheaper biotech medicines",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXZzeFd5a3g4MnVSa25VaDRzU0lKUjF5WWVURWJHVGNaUzJSb3N1UWVXLWtHeFpibDFOV2dLZzFtbWtQQUw4RWI3bkNjTi1Mb2VRZEJ3dldjbTl0clNvTUhZenJqeEVjVFVma3lzYlVsbHZpWmxPWE1aMnBydUlvTFZoOU5ZZEFZamk3b0V5Y25zUzQtcGYyd2lmaHFjQTRjOTJYaXQ4RUhzeG9kcXpsZmZBT3Nva2ZfNU9LMFl3?oc=5",
       "source": "Reuters",
       "date": "Oct 29",
       "timestamp": 1761721200000
+    },
+    {
+      "title": "\u2018Weak\u2019 evidence and an \u2018unpleasant\u2019 odor: FDA sheds light on drug refusal process",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2VnQ2dpOVVYRjBlMnFvNG9HcTdPOHFfTUhYSV8tOVZ4LVpMUjRydUJYcS1obFdiS01ob2dac1F6akEyUFBEakZ6emc5U2RBQ05KQ1Bxd1Z0Y2UwYnpHV2YyQk5WMzZPRklHb2hrdHBCblNqRVZ4MENLYjhlMFRaLXFqbGF1VDFnc1FFUU9TYU52S2tUbzExaEtKcm5rRWVjcjRYYUxjUnBlSVk?oc=5",
+      "source": "Fierce Pharma",
+      "date": "Jul 11",
+      "timestamp": 1752217200000
     },
     {
       "title": "Upheaval at FDA pushes some biotech firms to move early trials out of US",
@@ -280,6 +273,13 @@
       "source": "Reuters",
       "date": "Jan 2",
       "timestamp": 1704182400000
+    },
+    {
+      "title": "2022 drug approvals: After Aduhelm fiasco, FDA endorsements drop to 37",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEVKc2c4YjF6YnJtXzB0YlBGdUxlV3NUTUQ0MU5rUjVJUXBkeG1ENTJPVmZrU0ZGdDNSVWdodnpvSnV0S0VvYmc0bkhYWGVKU2xjSWV3cXJlQkdaRUlsWVJ2eU5UZG1jQ0lxaVRheUs5UHllc1VtTFFxT2E5T192ZG5uekNOeWY1OFJROTdEWVp5QW96eWgzNjlyWXZJb0hVbzRZenFxVnVVdzBmZ3ZOWk1Jbk94RTV4OGpv?oc=5",
+      "source": "Fierce Pharma",
+      "date": "Jan 3",
+      "timestamp": 1672732800000
     }
   ]
 }
