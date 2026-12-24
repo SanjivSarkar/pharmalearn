@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:30:47Z",
+  "updated": "2026-12-24T22:36:25Z",
   "items": [
     {
       "title": "Biotech Regulations \u2014 Global Pharma Shifts as US and EU Overhaul Rules",
@@ -86,13 +86,6 @@
       "timestamp": 1789023600000
     },
     {
-      "title": "Regeneron wins FDA approval to challenge Ipsen for rare bone disease market",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmdFbkZQRkZaOTRudE9SZ1JDR2J2TUpQQWxNYy1BYm5CaE5WVVRGdzlqWFczTS1fQmExeC0xV2pzSXFLY3I4b2Y2T0p0ZDBiWmV1WGg2LXRGWGdXZ2xPV3VFenVURkx4eE9MVG1CQ2hRZHprb3VEbHYtY3ZLLWpLR2RzRi1NQi1iN1g1SjdROXg5V3p5eDVZbjFRUVRyc1AzcW5YMUNNUQ?oc=5",
-      "source": "BioSpace",
-      "date": "Aug 20",
-      "timestamp": 1787209200000
-    },
-    {
       "title": "US FDA approves Replimune's skin cancer drug after prior rejections",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzRDTVZPLXhNYTNDWDYyVXZTemQwOXJNQVlVblBvZHVpbUxPX0dQQzVRVTJIT2h5ZmFjVGlOZjNScjRPT1FveDliRmtNdEh5WEtNWUF4Sk5xVi1qdV9aQ3A3eEZvWHNGUDFCWGNhT0ZEb2gwdWw1amRPWkJ2d1M4em1VVVZCdUM3YW9JLXhMamVWOUFseVZnNTd3OWFwaFdWdy1VNVlITVVqUWR6dFYzZ0xFRzlGZw?oc=5",
       "source": "Reuters",
@@ -149,13 +142,6 @@
       "timestamp": 1777014000000
     },
     {
-      "title": "FDA lays out policy wish list, including new trial pathway and new enforcement powers",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWTEycDFZVDVWY0lJZEtXWjBiSHMwblphd3hHZncxbWxWN0NyUlVucGFURGNkSWZZMUQtVE1xN0Z2eEEwQ0NRTDVIT2liOUQ4eldMN3VEcUFBckNWN18zOEktMjdLOUNTWTF4UWxpVjRZR3NYRW05WlJlQk9aMlloSnZfUkpPYnpQeEc1OTFBVFYyVUxvT3Q2ZXUzdFNGOEJnSFFjWXNsbE5JY0c4NnRwbEFHa1hnX0pQbGM0?oc=5",
-      "source": "Fierce Pharma",
-      "date": "Apr 7",
-      "timestamp": 1775545200000
-    },
-    {
       "title": "What 3 recent FDA rejections reveal about shifts inside the agency",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbXF1d3RidzFSRGFkRDA3UDRYbXdLVlpycWIxQkpobGhCaDFoVWlzMjMyeGpmeFNpVllnd25lVW1laDNkeUEzYzdmM2xqVTJMYzZsSmVOZ0hnalNlUmxtNGdIVjZ4Y2Qya3A1M3hhandjMHlobzBRTUhLekwteFJlRHhvZTRQRnhzWFN2eVZB?oc=5",
       "source": "Pharma Voice",
@@ -198,6 +184,13 @@
       "timestamp": 1768291200000
     },
     {
+      "title": "The emerging epicenter: Asia\u2019s role in biopharma\u2019s future",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUt6TjhqalJoV0RyTGFjdVoyaUdFQ3VFbHlVNXBpQ2lPMXdmU2pXbGxSTWtmY0otM0dTZktkS3pXVXk2Y2RYTnAtOUJJTDlzRkFwOXlkaDNMTS1lYm4wMXNZbGpuYWhTUFZHUlF2clJHU2tLaVQ3WXFDQ1E5WFJBR2hiY3dPNUFQbURaZjNJOGlUU3lSTGZHUkxJOGtBaUJnTW9SZ3JtMXN2bUdMY3psLU15dzBMX2ZR?oc=5",
+      "source": "McKinsey & Company",
+      "date": "Jan 7",
+      "timestamp": 1767772800000
+    },
+    {
       "title": "2025 drug approvals: Despite FDA tumult and macro uncertainty, biopharma scored with 55 new products",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQjVRa3Fjay05WEdjelFUYkNVdVQ5VFFPYk42eGRvLXpTOVJYdHJaTjY4RjE3VHlmOWM0SDV1QmZKNEJXTmg0YVd2eEptbllhaklWQy1vRWdwNC1aUmptb1BfdGZLUQ?oc=5",
       "source": "Fierce Pharma",
@@ -229,6 +222,13 @@
       "title": "RNAi biotech Arrowhead wins first FDA approval",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNG1sekVZclhCeVlfT1diN3NzaEJLOElVckN2YThoSGlhcXNfMlMtSHU2M19fX0V4aTlWQ1BlQWotREJnbGFuRl9XaHdtNUdyNDQ2LWdXVldobWFyRlY1dWIwWExTN0ZfZ0xrWFl2WU1IcDFvQUlmY0xKUDNGc29TQ1l6bmVSdFgzYzVBVTFCVjJrUTJWOEk4YUZWTUg5VUMteFNuUllpWkQtNnhVdXRYUVhKMA?oc=5",
       "source": "BioPharma Dive",
+      "date": "Nov 18",
+      "timestamp": 1763452800000
+    },
+    {
+      "title": "Arrowhead strikes true with 1st FDA approval, but Ionis competition looms",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05UdnRDMU9hQVBDdWhWSUJRcDVEMmtjdU5YS1hKRGNhM3h6WlhlaU1qaGFYWUtnMkV3cTlpSmk4MloyU2I1WlV3a3dCUWxBcEpaWk1rdXhXZ3pSN3lrZy0wV2pUOEwtM0NSdXM2MTVkMG1nM29nVXo5a1NwdktQREtaQ0N5SW5JODhiX2VjYmg1QURSWmhYQlpxNnBTc1lwWGg2RXZJRVlQcFJYczM2cDhhMEZZNTlheWF5V1hB?oc=5",
+      "source": "Fierce Pharma",
       "date": "Nov 18",
       "timestamp": 1763452800000
     },
