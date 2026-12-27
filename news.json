@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T04:58:40Z",
+  "updated": "2026-12-27T12:52:42Z",
   "items": [
     {
       "title": "Biotech Regulations \u2014 Global Pharma Shifts as US and EU Overhaul Rules",
@@ -35,13 +35,6 @@
       "source": "European Pharmaceutical Review",
       "date": "Dec 7",
       "timestamp": 1796630400000
-    },
-    {
-      "title": "How Biotech Upstart Beren Turned a Pharma Failure Into a First-in-Class FDA Approval",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGliZ3U5b1Zic1MxN0N1b2NtX2ljZ0tmTm9NZEpxYV9JdkE1T1R6bEpMWW4wbk5sVW5NTFlTY2NXckNRRTllZXc0VE4tcHJ4Yy1PcHI0UVlLRGFINWZsSHpYMEFVSkpUeUd3cG1zalRtdENSYnJUczl5ajJZdEQ1X1J5Um9NRXVnUnhSdUpmOS1oNzdDZ0VTQm9mVmstRm1GVV9iSDVSelNKTmZrOEZ1c2p2Q00yT3ZZeXY2Q0Jxb1Zsdw?oc=5",
-      "source": "MedCity News",
-      "date": "Nov 22",
-      "timestamp": 1795334400000
     },
     {
       "title": "FDA rejects Summit\u2019s ivonescimab, derailing US arrival of much-hyped PD-1xVEGF class",
@@ -149,6 +142,13 @@
       "timestamp": 1782802800000
     },
     {
+      "title": "The Pharma Choke Point",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBURUNMRkhJUERtaDV2MzBBWnJsUUNPVFpsZ0VPZnVwemdKNXBmdnQtWmhmUXZ6aUw2aGc0bkdhMzQ4TVNvWmlwdEFKaXJZdEF6am95MS1LdkpjMWMyWFdV?oc=5",
+      "source": "Council on Foreign Relations",
+      "date": "Jun 3",
+      "timestamp": 1780470000000
+    },
+    {
       "title": "FDA to reconsider treatment for rare cancer after its surprise rejection",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOek1rM1FHU3hZUkZmOG9BWjJVT3VNWWhBUWcwcWR6d1BTYmxqWUVyeG1WTmNyeGlQZnJyVm5RX3JxaFhlZ3FSZnBWRjFRM0NqLURGN1RlV2hPcGRSeG03TVNLc1Myc1Jmc3hnMmw5NHJYWVlpM05HdUo0N0duZmprejZRTQ?oc=5",
       "source": "STAT",
@@ -212,6 +212,13 @@
       "timestamp": 1767600000000
     },
     {
+      "title": "FDA comes bearing gifts early for Cytokinetics and blockbuster-to-be Myqorzo",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWE9fM3BoZmdsbDRTSzBTZFB4RXFmTzRHSUY5R0JoaW5GMmtHd3FJTXRaLWNVMTlFdXRQTDJLcG4zbF9EWUNNdmp0dnNVTk1BR2Z5OWhNNVlkeUNFN09ROUVoclZpc2NxTDdtQXltMEthZEFrQkZvS1Bsanl6MjM5SUJ1M1BhZFMtWGlvSDdNZHFuSG5mV1prakdiVXJYV3Rya2dNNVJYcnUwcnZW?oc=5",
+      "source": "Fierce Pharma",
+      "date": "Dec 22",
+      "timestamp": 1766390400000
+    },
+    {
       "title": "Cytokinetics heart drug wins FDA approval, the biotech\u2019s first",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3JCYk1PcUE4QnFWS0JmdW9id3V0dW9BVk5YWW8wYmtxU1RtN0ZUOEozX05jclR6VFdSSWhaOExMLVhmSktrZ2hBOGxva3NJbWtJeEotcXluVnAtbnE3cFJGVWpkOElUUldGbDBEeDExRDhGazhZMXU5a2UtSnpiZUJNbkhCOW53?oc=5",
       "source": "STAT",
@@ -273,13 +280,6 @@
       "source": "Reuters",
       "date": "Jan 2",
       "timestamp": 1704182400000
-    },
-    {
-      "title": "2022 drug approvals: After Aduhelm fiasco, FDA endorsements drop to 37",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTEVKc2c4YjF6YnJtXzB0YlBGdUxlV3NUTUQ0MU5rUjVJUXBkeG1ENTJPVmZrU0ZGdDNSVWdodnpvSnV0S0VvYmc0bkhYWGVKU2xjSWV3cXJlQkdaRUlsWVJ2eU5UZG1jQ0lxaVRheUs5UHllc1VtTFFxT2E5T192ZG5uekNOeWY1OFJROTdEWVp5QW96eWgzNjlyWXZJb0hVbzRZenFxVnVVdzBmZ3ZOWk1Jbk94RTV4OGpv?oc=5",
-      "source": "Fierce Pharma",
-      "date": "Jan 3",
-      "timestamp": 1672732800000
     }
   ]
 }
