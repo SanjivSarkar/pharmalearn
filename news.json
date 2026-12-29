@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-29T01:36:23Z",
+  "updated": "2026-12-29T14:44:50Z",
   "items": [
     {
       "title": "FDA Approves Rare Disease Drugs as Companies Target $1.9 Trillion Market",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHJ1M244Ny0wZExWVTNWMkcxMy00azdCSXFISWpFYzUwSm10ZTlGUi1BUUtvWDhLTUFZNVJqajlBQVNNLThJZFI3X3c2T01wVk92LWlja0FwZlRTRXVHMEo1UUk1bUsxdG1BdEdmZF9fNm43TXFadFNjc05sRnZ5STNvLWUtS2Rs?oc=5",
       "source": "\uc870\uc120\uc77c\ubcf4",
-      "date": "Dec 14",
-      "timestamp": 1797287605000
+      "date": "Dec 15",
+      "timestamp": 1797321600000
     },
     {
       "title": "Northway Biotech secures FDA manufacturing approval for biosimilar supply from Lithuania",
@@ -121,18 +121,18 @@
       "timestamp": 1783321200000
     },
     {
+      "title": "Pharma and biotech innovation and competition in 2026: Five areas to watch",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWENkWHVpUkFoWUVuN0ZHbFNfNmJXdkt2bHZyRC1DTzVVNE5GUDZZV19DcVBxenU4UXZhU0VFNnlWb2ZtQ3dtZmFtWmRkSEJLU3JfcjN6RGxUczdVbTBCSUY2ME9tYnlCY2RMV3Fhd0QwYWtkZ214SmNYaTZBZmF2ZEVDMkE2OW1HTmliZXJSSGR0cEo4bWh6M0QzYWpTZ1kteWNwSG8yWW96VDNmLVE?oc=5",
+      "source": "Hogan Lovells Cadwalader",
+      "date": "Jul 3",
+      "timestamp": 1783084104000
+    },
+    {
       "title": "Seven Companies Selected for FDA Pilot to Strengthen US Drug Supply Chain",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGJxaEFHZmYyZDY4QWNOMlV4Si15Zm5CRXMtNkNzV2JfVmlhdXdCVW00RVBHNTRlRHRoSjZuRnRUMVFpUWZuekN2NzlmYjJMOFViMmM1WEF4N3QwUEwwd1RrcG9XLUl1cXZ2TTRrWGR6S0Y1ZlRoekU0bUNHcVQtdFNlVy1tOXVicXFDcThpUWhYSTF6cGxKQnFjVUdBa1pIdmc3XzNaUGhwdFA5ck5pSV9PeURpcU5G?oc=5",
       "source": "Pharmaceutical Commerce",
       "date": "Jun 30",
       "timestamp": 1782802800000
-    },
-    {
-      "title": "China\u2019s Rise in Drug Development Looms Over U.S.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3J2dFowWVY5NVM4QXpQVFBiOG9LeFkxZ0oxV291V1B2NXNEMEtIUVM2WWRuYTJzNEJwZHNGaXQySk9iMG0xMDJuM1d0YnV6b2NCUFc1UzlJYVNUV05rRUtMeVFEaHBVY2hSRjYycHpaVUtmU3RhUy1zWUJIY1hUVWs0RQ?oc=5",
-      "source": "The New York Times",
-      "date": "May 31",
-      "timestamp": 1780210800000
     },
     {
       "title": "FDA to reconsider treatment for rare cancer after its surprise rejection",
@@ -198,13 +198,6 @@
       "timestamp": 1767600000000
     },
     {
-      "title": "FDA comes bearing gifts early for Cytokinetics and blockbuster-to-be Myqorzo",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWE9fM3BoZmdsbDRTSzBTZFB4RXFmTzRHSUY5R0JoaW5GMmtHd3FJTXRaLWNVMTlFdXRQTDJLcG4zbF9EWUNNdmp0dnNVTk1BR2Z5OWhNNVlkeUNFN09ROUVoclZpc2NxTDdtQXltMEthZEFrQkZvS1Bsanl6MjM5SUJ1M1BhZFMtWGlvSDdNZHFuSG5mV1prakdiVXJYV3Rya2dNNVJYcnUwcnZW?oc=5",
-      "source": "Fierce Pharma",
-      "date": "Dec 22",
-      "timestamp": 1766390400000
-    },
-    {
       "title": "Cytokinetics heart drug wins FDA approval, the biotech\u2019s first",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS3JCYk1PcUE4QnFWS0JmdW9id3V0dW9BVk5YWW8wYmtxU1RtN0ZUOEozX05jclR6VFdSSWhaOExMLVhmSktrZ2hBOGxva3NJbWtJeEotcXluVnAtbnE3cFJGVWpkOElUUldGbDBEeDExRDhGazhZMXU5a2UtSnpiZUJNbkhCOW53?oc=5",
       "source": "STAT",
@@ -229,6 +222,13 @@
       "title": "US FDA proposes moves to speed availability of some cheaper biotech medicines",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOXZzeFd5a3g4MnVSa25VaDRzU0lKUjF5WWVURWJHVGNaUzJSb3N1UWVXLWtHeFpibDFOV2dLZzFtbWtQQUw4RWI3bkNjTi1Mb2VRZEJ3dldjbTl0clNvTUhZenJqeEVjVFVma3lzYlVsbHZpWmxPWE1aMnBydUlvTFZoOU5ZZEFZamk3b0V5Y25zUzQtcGYyd2lmaHFjQTRjOTJYaXQ4RUhzeG9kcXpsZmZBT3Nva2ZfNU9LMFl3?oc=5",
       "source": "Reuters",
+      "date": "Oct 29",
+      "timestamp": 1761721200000
+    },
+    {
+      "title": "WATCH: Health Secretary RFK Jr. announces new FDA move to fast-track biosimilar drug approvals",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1pfM0tuczJHdDVueWhiX3RlTEU2cWFQcmlJUjFiTmd3NzRzM2VxNmZrU0RwSWxtMjFfOGk1RnEwSDVKUTdINldoMEhWSTRqSDY0elRmSXFCUTJMTWV0aDdzRkF0cjZXd0hMUGhvZU1tR3BLcEpoRW1IOVJwZGtsWUJ5eGpXLWkyZmhsMXNyYUZtNE5NNjIxaG1mQTlVUTBlM0tTd2lITUJDUmJkcGpnNllMbEkyUWhVZGVyRHpuWHN4LWdxdnZNMXRvb2JNZXlq?oc=5",
+      "source": "PBS",
       "date": "Oct 29",
       "timestamp": 1761721200000
     },
