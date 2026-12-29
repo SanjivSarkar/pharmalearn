@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:44:50Z",
+  "updated": "2026-12-29T23:15:45Z",
   "items": [
     {
       "title": "FDA Approves Rare Disease Drugs as Companies Target $1.9 Trillion Market",
@@ -72,13 +72,6 @@
       "timestamp": 1789369200000
     },
     {
-      "title": "FDA expands Bayer lung cancer drug approval",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWxZdTJod29yTnpya3hpYlNrTkZCOHE5V2FmekZOUHJTOGhORjNDNmNNS2xBUnJ2d2NxUURVcXF2WG5INW1ndTBsc0VPVGlremJBTi0zTnEtckJkSE9adG1KNGpSQnVIeHVCbU5HeXJFMUd5WGIxeE8zTlZuUFhCTHBLUFg2UGcydzg2YkVBdjdpVU9uc1phNw?oc=5",
-      "source": "STAT",
-      "date": "Sep 10",
-      "timestamp": 1789023600000
-    },
-    {
       "title": "Regeneron wins FDA approval to challenge Ipsen for rare bone disease market",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmdFbkZQRkZaOTRudE9SZ1JDR2J2TUpQQWxNYy1BYm5CaE5WVVRGdzlqWFczTS1fQmExeC0xV2pzSXFLY3I4b2Y2T0p0ZDBiWmV1WGg2LXRGWGdXZ2xPV3VFenVURkx4eE9MVG1CQ2hRZHprb3VEbHYtY3ZLLWpLR2RzRi1NQi1iN1g1SjdROXg5V3p5eDVZbjFRUVRyc1AzcW5YMUNNUQ?oc=5",
       "source": "BioSpace",
@@ -133,6 +126,13 @@
       "source": "Pharmaceutical Commerce",
       "date": "Jun 30",
       "timestamp": 1782802800000
+    },
+    {
+      "title": "China\u2019s Rise in Drug Development Looms Over U.S.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY3J2dFowWVY5NVM4QXpQVFBiOG9LeFkxZ0oxV291V1B2NXNEMEtIUVM2WWRuYTJzNEJwZHNGaXQySk9iMG0xMDJuM1d0YnV6b2NCUFc1UzlJYVNUV05rRUtMeVFEaHBVY2hSRjYycHpaVUtmU3RhUy1zWUJIY1hUVWs0RQ?oc=5",
+      "source": "The New York Times",
+      "date": "May 31",
+      "timestamp": 1780210800000
     },
     {
       "title": "FDA to reconsider treatment for rare cancer after its surprise rejection",
